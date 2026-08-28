@@ -87,6 +87,8 @@ The paper's own closing line invites us in: whether the language/logic dissociat
 
 ### 4.1 The architectural thesis
 
+> 🐢 **Want this diagram unpacked slowly, with zero jargon?** Read the companion deep-dive: [The Architectural Thesis, Explained Slowly](architectural-thesis-explained.md).
+
 ```mermaid
 flowchart LR
     subgraph HUMAN["Human brain (this paper)"]
